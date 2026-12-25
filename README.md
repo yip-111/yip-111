@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm [Your Name] 👋
 
-<!--
-**yip-111/yip-111** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[Your programme] student at [Your University]. This portfolio records my projects and learning, year by year.
 
-Here are some ideas to get you started:
+**Interests:** [e.g. computer hardware, networking, software development]
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Featured Projects
+
+### Year 1
+
+| Project | What it covers |
+| --- | --- |
+| [🖥️ PC Assembly](./year1/PC-Assembly.md) | Building a desktop computer and checking that it boots |
+| [🎤 Industry Talk](./year1/Industry-Talk.md) | Takeaways from a talk by an industry speaker |
+
+### Year 2
+
+_Coming soon._ See the [Year 2 folder](./year2/README.md).
+
+## 📫 Contact
+
+- Email: [your.email@example.com]
+- LinkedIn: [your LinkedIn URL]
