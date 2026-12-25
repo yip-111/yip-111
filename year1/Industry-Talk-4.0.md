@@ -8,13 +8,17 @@ A talk on [topic].
 
 ## Gallery
 
-![Industry Talk 4.0 presentation](../media/industry-talk-4-1.jpg)
+![Assignment 4, page 1](../media/TIS_Assignment4_page1.jpg)
 
-**Reflection:** The key point I took away was [key point]. It matters to me because [reason].
+**Reflection:** The main idea on this page is [idea]. I learned that [insight].
 
-![Attending Industry Talk 4.0](../media/industry-talk-4-2.jpg)
+![Assignment 4, page 2](../media/TIS_Assignment4_page2.jpg)
 
-**Reflection:** This talk made me realise that [insight]. My next step is to [action].
+**Reflection:** This part made me think about [topic]. My next step is to [action].
+
+## Report
+
+[📄 Read the full assignment](../media/TIS%20Assignment%204.pdf)
 
 ---
 
