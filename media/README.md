@@ -10,18 +10,18 @@ Hi, I'm CHAN MAN YIP 👋
 Year 1
 </p>
 
- PC Assembly
+- PC Assembly
  </p>
 
- NALI 2026
+- NALI 2026
  </p>
 
- Industry Talk 1.0
+- Industry Talk 1.0
  </p>
 
- Industry Talk 3.0
+- Industry Talk 3.0
  </p>
 
- Industry Talk 4.0
+- Industry Talk 4.0
  </p>
 
