@@ -18,7 +18,7 @@ A talk on "IoT in Action: Connecting Technology to Real-World Solutions". The sp
 
 ## Report
 
-[📄 Read the full assignment](../media/TIS_Assignment3.pdf)
+[📄 Read the full assignment](../media/TIS_Assignment3.pdf.pdf)
 
 ---
 
